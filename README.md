@@ -1,15 +1,8 @@
 # SeñaLeng 🤟 — Aprende Lengua de Señas Mexicana
-
-Proyecto integrador de la **Unidad I – Aplicaciones Web Progresivas**
-Ingeniería en Desarrollo y Gestión de Software · **IDGS-10A** · Universidad Tecnológica de Aguascalientes
-Profesor: Jesus Bryan Gonzalez Delgado · **Equipo 6**
-
 | Integrante | Matrícula |
 |---|---|
 | Christopher Esquivel García | 230747 |
-| Jesus Antonio Castillo Coronado | 230192 |
-| Axel Ivan Feliciano Hernandez | 230538 |
-| Karol Teresa Bernal Gallegos | 230627 |
+
 
 ---
 
